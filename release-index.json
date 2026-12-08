@@ -169,12 +169,12 @@
       "catalogHash": "7c7290bfa8b9683d4ee958dfd9b18678",
       "channel": "release",
       "gameVersion": "3.3.0",
-      "manifestSha256": "6d3ed47752afd7dd5c5d6e7b0a8d407b254253ebadc7446678c76552c9a981ef",
-      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p0/CN_ANDROID_manifest.json",
-      "patchVersion": "v3.3.0_r231_p0",
+      "manifestSha256": "59296f2a31e7b1b5a0ec782666a1c0ef24d2789682dea74963515a672ca02ea5",
+      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p1/CN_ANDROID_manifest.json",
+      "patchVersion": "v3.3.0_r231_p1",
       "revision": "231",
       "route": "CN_ANDROID",
-      "uploadedAt": "2026-12-08T05:56Z"
+      "uploadedAt": "2026-12-08T10:12Z"
     },
     {
       "catalogHash": "e957842cd48cf573fe2cdb5109480c59",
@@ -299,12 +299,12 @@
       "catalogHash": "fd5f35ad2ac38e7ce7ddc31c50b0432e",
       "channel": "release",
       "gameVersion": "3.3.0",
-      "manifestSha256": "0a78d639b3f1023bdc239dbd38fb2285a1758697edd05ecf30f0a851e1538ead",
-      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p0/CN_STEAM_manifest.json",
-      "patchVersion": "v3.3.0_r231_p0",
+      "manifestSha256": "e5615fb8be6c474c7116e788b288711b12fd026538d365c361fe91f20322f150",
+      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p1/CN_STEAM_manifest.json",
+      "patchVersion": "v3.3.0_r231_p1",
       "revision": "230",
       "route": "CN_STEAM",
-      "uploadedAt": "2026-12-08T05:56Z"
+      "uploadedAt": "2026-12-08T10:12Z"
     },
     {
       "addressablesPaths": [
@@ -473,12 +473,12 @@
       "catalogHash": "b9ded9bfe3a1b57d15f90782006469e4",
       "channel": "release",
       "gameVersion": "3.3.0",
-      "manifestSha256": "24bb9cd98d682a0829712a343bd50b92bb799201977d0c0a210be2fde9e78ee8",
-      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p0/INT_ANDROID_manifest.json",
-      "patchVersion": "v3.3.0_r231_p0",
+      "manifestSha256": "b7dd050e75ac386e9f6a4546fd2ebc635e32a2c75fa68f01cc914554774a1b43",
+      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p1/INT_ANDROID_manifest.json",
+      "patchVersion": "v3.3.0_r231_p1",
       "revision": "231",
       "route": "INT_ANDROID",
-      "uploadedAt": "2026-12-08T05:56Z"
+      "uploadedAt": "2026-12-08T10:12Z"
     },
     {
       "catalogHash": "fd58ba01bbca5e5e389b5b73240df134",
@@ -592,12 +592,12 @@
       "catalogHash": "138472939e8de2429cbe53cbc72f7970",
       "channel": "release",
       "gameVersion": "3.3.0",
-      "manifestSha256": "d5820f0fc7b59ebdeadeaa527bf2231556e8ea597806d14f7d13980d20346269",
-      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p0/INT_STEAM_manifest.json",
-      "patchVersion": "v3.3.0_r231_p0",
+      "manifestSha256": "c027a1afe46f2181c823a2bf2afd451dc27549afb1de00ee4899762c2ac98025",
+      "manifestUrl": "https://github.com/maynut02/astral-party-korean-patch/releases/download/v3.3.0_r231_p1/INT_STEAM_manifest.json",
+      "patchVersion": "v3.3.0_r231_p1",
       "revision": "230",
       "route": "INT_STEAM",
-      "uploadedAt": "2026-12-08T05:56Z"
+      "uploadedAt": "2026-12-08T10:12Z"
     }
   ],
   "schemaVersion": 1
